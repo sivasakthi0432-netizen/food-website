@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Success</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="success-body">
+
+  <div class="success-box">
+    <div class="check-circle">
+      <div class="check-mark"></div>
+    </div>
+
+    <h2>Order Placed Successfully!</h2>
+    <p>Your delicious food is on the way 🍽️</p>
+
+    <p class="redirect-text">Redirecting to Home...</p>
+    <audio autoplay> <source src="images/paytm_payment_tune.mp3" type="audio/mpeg"> </audio>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      window.location.href = "index.html";
+    }, 4000);
+  </script>
+
+</body>
+</html>

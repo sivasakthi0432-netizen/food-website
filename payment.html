@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment - PICXY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Payment</h2>
+
+<!-- ORDER SUMMARY -->
+<div class="payment-box">
+  <h3>Order Summary</h3>
+  <div id="paymentItems"></div>
+
+  <p>Items Total: <span id="payItemTotal">₹0</span></p>
+  <p>Delivery Charge: ₹40</p>
+  <h3>Total Payable: <span id="payGrandTotal">₹0</span></h3>
+</div>
+
+<!-- PAYMENT OPTIONS -->
+<div class="payment-box">
+  <h3>Select Payment Method</h3>
+
+  <label class="pay-option">
+    <input type="radio" name="pay" checked>
+    UPI (Google Pay / PhonePe / Paytm)
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="pay">
+    Credit / Debit Card
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="pay">
+    Cash on Delivery
+  </label>
+
+  <button class="pay-btn" onclick="confirmPayment()">Confirm Payment</button>
+</div>
+<audio id="successSound" src="sounds/success.mp3"></audio>
+
+<script src="payment.js"></script>
+</body>
+</html>

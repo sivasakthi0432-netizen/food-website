@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"> 
+ 
+<head>
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCart()"></body>
+<div class="yourcart">
+    <h2 >Your Cart</h2>
+</div>
+
+
+<div id="cartItems"></div>
+
+<hr>
+<div class="total">
+
+<p>Items Total: <span id="itemTotal">₹0</span></p>
+<p>Delivery Charge: ₹40</p>
+<h3>Grand Total: <span id="grandTotal">₹0</span></h3>
+</div>
+<a href="payment.html">
+  <button class="pay-btn" onclick="goToPayment()">Pay Now</button>
+</a>
+<p id="cartMsg" class="cart-msg"></p>
+
+
+<script src="script.js"></script>
+<script>
+  loadCart();
+</script>
+</body>
+   </html>
+

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     
+    <title>
+      GRILL&THRILL - Home
+       </title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div>
+      <img src="images/pic1.png" alt="" class="full-img" />
+    </div>
+    <div>
+      <div class="brand">
+        <h1>GRILL&THRILL</h1>
+        <p>Fresh Non-Veg • Real Taste</p>
+      </div>
+
+      <div class="tittle1">
+        
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+
+        <a href="cart.html" class="addcart">
+          <img src="images/cart image.svg" alt="" />
+          <button
+            class="btn"
+            onclick="addCart('Parotta', 40, 'images/po11.jpg')"
+          >
+            Add Cart
+          </button>
+        </a>
+      </div>
+      <section class="food-section">
+        <h2>Our Popular Items</h2>
+
+        <div class="food-container">
+          <div class="food-box">
+            <img src="images/chiken.png" alt="Chicken" />
+            <h3>Chicken Special</h3>
+            <p>Juicy & spicy chicken dishes</p>
+            <a href="order.html" class="order-btn">Order Now</a>
+          </div>
+
+          <div class="food-box">
+            <img src="images/mutton.jpg" alt="Mutton" />
+            <h3>Mutton Special</h3>
+            <p>Rich & tasty mutton recipes</p>
+            <a href="mutton.html" class="order-btn">Order Now</a>
+          </div>
+
+          <div class="food-box">
+            <img src="images/veg.jpg" alt="Veg" />
+            <h3>Veg Special</h3>
+            <p>Fresh & healthy veg meals</p>
+            <a href="veg.html" class="order-btn">Order Now</a>
+          </div>
+          <div class="food-box">
+            <img src="images/p1.jpg" alt="Pizza" />
+            <h3>Pizza Special</h3>
+            <p>Delicious & crispy pizza</p>
+            <a href="pizza.html" class="order-btn">Order Now</a>
+          </div>
+          <div class="food-box">
+            <img src="images/c2.jpg" alt="Chapathi" />
+            <h3>Chapathi Special</h3>
+            <p>Soft & delicious chapathis</p>
+            <a href="chapathi.html" class="order-btn">Order Now</a>
+          </div>
+          <div class="food-box">
+            <img src="images/po11.jpg" alt="Parotta" />
+            <h3>Parotta Special</h3>
+            <p>Soft & delicious parottas</p>
+            <a href="parotta.html" class="order-btn">Order Now</a>
+          </div>
+          <button class="button-vieworder" onclick="openOrders()">📦 View Orders</button>
+         <input
+  type="text"
+  id="searchInput"
+  placeholder="Search food..."
+  onkeyup="searchItems()"
+  class="search-bar"
+/>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
