@@ -247,7 +247,7 @@ if (parottaContainer) {
   parottaItems.forEach(item => {
     parottaContainer.innerHTML += `
       <div class="food-box">
-        <img src="${item.img}" alt="${item.name}">
+        <img src="${item.img}" alt="${item.name}"> 
         <h3>${item.name}</h3>
         <p>₹${item.price}</p>
         <button onclick="addToCart('${item.name}', ${item.price}, '${item.img}')">
@@ -257,10 +257,10 @@ if (parottaContainer) {
     `;
   });
 }
-// GET CART FROM STORAGE
+
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-// ADD TO CART
+
 function addToCart(name, price, img) {
   let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
@@ -272,7 +272,7 @@ function addToCart(name, price, img) {
     cart.push({
       name: name,
       price: price,
-      img: window.location.origin + "/" + img, // ✅ FIX
+      img: window.location.origin + "/" + img, 
       qty: 1
     });
   }
@@ -281,7 +281,7 @@ function addToCart(name, price, img) {
   alert("Item added to cart");
 }
 
-// LOAD CART PAGE
+
 function loadCart() {
   const cartDiv = document.getElementById("cartItems");
   const itemTotal = document.getElementById("itemTotal");
@@ -321,7 +321,7 @@ function loadCart() {
   grandTotal.innerText = "₹" + (total + 40);
 }
 
-// CHANGE QTY
+
 function changeQty(index, change) {
   cart[index].qty += change;
 
@@ -340,7 +340,7 @@ function removeItem(index) {
   cart.splice(index, 1);
   localStorage.setItem("cart", JSON.stringify(cart));
   loadCart();
-}  // remove item completely
+} 
 
   function goToPayment() {
   let cart = JSON.parse(localStorage.getItem("cart")) || [];

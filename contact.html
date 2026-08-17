@@ -27,24 +27,32 @@
   <p>We are happy to serve you 😊</p>
 
   <div class="contact-box">
-    <p><strong>Restaurant Name:</strong> PICXY</p>
+    <p><strong>Restaurant Name:</strong> GRILL&THRILL</p>
     <p><strong>Address:</strong> No.45, Anna Nagar, Chennai, Tamil Nadu</p>
     <p><strong>Phone:</strong> +91 98765 43210</p>
-    <p><strong>Email:</strong> picxyfood@gmail.com</p>
+    <p><strong>Email:</strong> GRILL&THRILLfood@gmail.com</p>
     <p><strong>Working Hours:</strong> 10:00 AM – 10:30 PM</p>
   </div>
 
   <!-- CONTACT FORM -->
   <div class="contact-form">
     <h3>Send Message</h3>
-    <form>
+   <form onsubmit="sendMessage(event)">
       <input type="text" placeholder="Your Name" required>
       <input type="email" placeholder="Your Email" required>
       <textarea placeholder="Your Message" rows="4" required></textarea>
       <button type="submit">Send Message</button>
     </form>
+    
   </div>
 </section>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      alert("Thank you for contacting us! We will get back to you soon.");
+    }
+  </script>
 
 </body>
 </html>
